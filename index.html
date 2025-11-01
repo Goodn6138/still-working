@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Click Test</title>
+    <script>
+        async function handleClick() {
+            const response = await fetch('/click');
+            const data = await response.json();
+            document.getElementById('result').textContent = data.message;
+        }
+    </script>
+</head>
+<body>
+    <h1>Button Click Test</h1>
+    <button onclick="handleClick()">Click Me</button>
+    <p id="result"></p>
+</body>
+</html>
